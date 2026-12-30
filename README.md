@@ -1,42 +1,27 @@
-build/
-out/
-bin/
-lib/
-*.vcxproj*
-*.sln
-*.dir/
-CMakeCache.txt
-CMakeFiles/
-cmake_install.cmake
-install_manifest.txt
+# LPSO
 
-*.dll
-*.exe
-*.lib
-*.exp
-*.pdb
-*.obj
-*.ilk
-*.idb
-*.pch
+Экспериментальная прокси-библиотека (`version.dll`) для снижения микрофризов в играх на DirectX 12 за счёт фонового прогрева шейдеров (PSO) и предзагрузки горячих участков ассетов в системный файловый кэш Windows.
 
-_deps/
+> **Статус проекта:** C++ ядро собирается под Windows x64, проверены экспорты `version.dll` и смещения `vtable`. Тестирование в реальных играх и сборка нативным MSVC ещё не проводились.
 
-.vscode/
-.vs/
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+---
 
-*.log
-*.dmp
-*.db
-*.sqlite
-*.sqlite3
-*.bin
-*.cache
+## Архитектура и ключевые решения
 
-Thumbs.db
-Desktop.ini
-.DS_Store
+1. **Прогрев PSO внутри процесса игры**
+   Кэш драйвера видеокарты (NVIDIA/AMD/Intel) обычно привязан к конкретному `.exe` и его пути. Вместо внешнего прогреватора перехватчик работает в контексте самого процесса: сохраняет дескрипторы `CreateGraphicsPipelineState` / `CreateComputePipelineState` и при обнаружении новой версии драйвера асинхронно пересоздаёт их в фоновых потоках при запуске игры.
+
+2. **Предзагрузка ассетов через файловый кэш ОС (`PrefetchVirtualMemory`)**
+   Игровые движки читают пакеты ресурсов через стандартные системные вызовы (`ReadFile`), поэтому изолированный буфер в памяти процесса остаётся для них невидимым. Вместо ручного RAM-диска модуль отслеживает часто запрашиваемые 1-МБ чанки файлов и прогревает их через `PrefetchVirtualMemory` в файловый кэш Windows.
+   * *Ограничение:* это устраняет задержки чтения с накопителя (I/O stutter), но не влияет на скорость передачи данных по шине PCIe в VRAM.
+
+---
+
+## Сборка (Windows x64)
+
+Проект использует CMake и автоматически подтягивает `MinHook` через `FetchContent`.
+
+### MSVC (Visual Studio Build Tools)
+```powershell
+cmake -B build -A x64
+cmake --build build --config Release
