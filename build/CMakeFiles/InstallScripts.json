@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/code/Lpso/build/cmake_install.cmake",
+		"D:/code/Lpso/build/_deps/minhook-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

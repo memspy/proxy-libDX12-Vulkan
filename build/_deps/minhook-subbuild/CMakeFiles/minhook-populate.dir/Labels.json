@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/minhook-populate"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/f4c640f776b028696adab6e33b839926/minhook-populate.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/57ca232ff0e10159a7f2092d3449f707/minhook-populate-complete.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-build.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-configure.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-download.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-install.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-patch.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-test.rule"
+		},
+		{
+			"file" : "D:/code/Lpso/build/_deps/minhook-subbuild/CMakeFiles/0238d2738e56c55eb8caa97e4f7fcea5/minhook-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"minhook-populate"
+		],
+		"name" : "minhook-populate"
+	}
+}

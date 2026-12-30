@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\code\Lpso\build\CMakeFiles\b10d909ec3358eafde89f2615c79c3ac\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2D4F3DA5-87ED-3F0C-A856-C51904544FD7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
